@@ -1,0 +1,6 @@
+@Dental_Flow.API_HostAddress = http://localhost:5086
+
+GET {{Dental_Flow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

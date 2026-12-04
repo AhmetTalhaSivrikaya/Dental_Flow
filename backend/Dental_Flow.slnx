@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Dental_Flow.API/Dental_Flow.API.csproj" />
+  <Project Path="Dental_Flow.Tests/Dental_Flow.Tests.csproj" />
+</Solution>
