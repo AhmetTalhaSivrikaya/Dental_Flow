@@ -17,15 +17,4 @@
 
 ---
 
-## 📂 Proje Klasör Yapısı
 
-```text
-DentalFlow/
-├── docs/                              # SRS Ara dönem raporu ve UML diyagramları
-├── backend/                           # C# .NET Web API (DentalFlow.sln)
-│   ├── DentalFlow.API/
-│   │   ├── Domain/                    # ORTAK VERİTABANI MODELLERİ (Entities & Enums)
-│   │   ├── Data/                      # Entity Framework Core DbContext & Seed veriler
-│   │   └── Modules/                   # Modül bazlı izole servisler ve controller'lar
-│   └── DentalFlow.Tests/              # xUnit Birim Testleri
-└── frontend/                          # Modern Web Arayüzü (React / HTML-JS)
